@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1plus1-ukraina" tvg-logo="https://abc.doas.top/picons/1plus1-ukraina.png" group-title="Общие",1+1 Україна
+#EXTINF:-1 tvg-id="1plus1-ukraina" tvg-logo="https://abc.doas.top/picons/1plus1-ukraina.png" group-title="Общие",1+1+1 Україна
 http://194.213.121.1:4321/udp/228.0.0.212:1234
 #EXTINF:-1 tvg-id="" tvg-logo="https://abc.doas.top/picons/2plus2.png" group-title="Общие",2+2
 http://194.213.121.1:4321/udp/228.0.3.216:1234
