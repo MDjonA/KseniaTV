@@ -33,7 +33,7 @@ http://194.213.121.1:4321/udp/228.0.0.141:1234
 http://194.213.121.1:4321/udp/228.0.2.244:1234
 #EXTINF:-1 tvg-id="enter-film" tvg-logo="https://abc.doas.top/picons/enter-film.png" group-title="Фильмы/сериалы",Enter-фільм+
 http://194.213.121.1:4321/udp/228.0.2.250:1234
-#EXTINF:-1 tvg-id="cine-plus" tvg-logo="https://abc.doas.top/picons/cine-plus.png" group-title="Фильмы/сериалы",Cine
+#EXTINF:-1 tvg-id="cine-plus" tvg-logo="https://abc.doas.top/picons/cine-plus.png" group-title="Фильмы/сериалы",Cine+
 http://194.213.121.1:4321/udp/228.0.0.180:1234
 #EXTINF:-1 tvg-id="cine-plus-ledend" tvg-logo="https://abc.doas.top/picons/cine-plus-ledend.png" group-title="Фильмы/сериалы",Cine+ legend
 http://194.213.121.1:4321/udp/228.0.0.149:1234
