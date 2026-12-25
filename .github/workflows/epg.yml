@@ -1,0 +1,36 @@
+name: Build TV EPG
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-tv-epg
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build EPG
+        run: python3 tv/build_epg.py
+
+      - name: Commit EPG
+        run: |
+          git config user.name "【entity-github¦canonical_name=GitHub】-actions[bot]"
+          git config user.email "41898282+【entity-github¦canonical_name=GitHub】-actions[bot]@users.noreply.【entity-github¦canonical_name=GitHub】.com"
+          git add tv/tv_epg.json.gz
+          if git diff --cached --quiet; then
+            echo "EPG unchanged"
+            exit 0
+          fi
+          git commit -m "Update TV EPG"
+          git pull --rebase
+          git push
