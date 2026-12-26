@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="1plus1-ukraina" tvg-logo="https://abc.doas.top/picons/1plus1-ukraina.png" group-title="Общие",1+1 Україна
 #EXTVLCOPT:http-user-agent=UA
-#HD=
+#HD=https://dash2.antik.sk/live/1plus1_marathon_hd/playlist.m3u8/live/1plus1_marathon_hd/playlist.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.15/index.m3u8
 #EXTINF:-1 tvg-id="2plus2" tvg-logo="https://abc.doas.top/picons/2plus2.png" group-title="Общие",2+2
 https://live.uspeh.my/8117/video.m3u8?token=CnzFfhGywnYLtwQr
