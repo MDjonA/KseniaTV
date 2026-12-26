@@ -1,12 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="1plus1-ukraina" tvg-logo="https://abc.doas.top/picons/1plus1-ukraina.png" group-title="Общие",1+1 Україна
-http://194.213.121.1:4321/udp/228.0.0.212:1234
+http://138.201.201.47//playlist.php?id=1plus1-ukraina-hd
 #EXTINF:-1 tvg-id="2plus2" tvg-logo="https://abc.doas.top/picons/2plus2.png" group-title="Общие",2+2
-http://194.213.121.1:4321/udp/228.0.3.216:1234
+http://138.201.201.47//playlist.php?id=2plus2-hd
 #EXTINF:-1 tvg-id="novy-kanal-ua" tvg-logo="https://abc.doas.top/picons/novy-kanal-ua.png" group-title="Общие",Новый канал
-http://194.213.121.1:4321/udp/228.0.3.238:1234
+https://live.uspeh.my/8130/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="stb-ua" tvg-logo="https://abc.doas.top/picons/stb-ua.png" group-title="Общие",СТБ
-http://194.213.121.1:4321/udp/228.0.3.217:1234
+https://live.uspeh.my/8090/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="ictv-ua" tvg-logo="https://abc.doas.top/picons/ictv-ua.png" group-title="Общие",ICTV
 http://194.213.121.1:4321/udp/228.0.3.239:1234
 #EXTINF:-1 tvg-id="ictv-ukraine" tvg-logo="https://abc.doas.top/picons/ictv-ukraine.png" group-title="Общие",ICTV2
@@ -33,7 +33,7 @@ http://194.213.121.1:4321/udp/228.0.0.141:1234
 http://194.213.121.1:4321/udp/228.0.2.244:1234
 #EXTINF:-1 tvg-id="enter-film" tvg-logo="https://abc.doas.top/picons/enter-film.png" group-title="Фильмы/сериалы",Enter-фільм+
 http://194.213.121.1:4321/udp/228.0.2.250:1234
-#EXTINF:-1 tvg-id="cine-plus" tvg-logo="https://abc.doas.top/picons/cine-plus.png" group-title="Фильмы/сериалы",Cine+
+#EXTINF:-1 tvg-id="cine-plus" tvg-logo="https://abc.doas.top/picons/cine-plus.png" group-title="Фильмы/сериалы",Cine
 http://194.213.121.1:4321/udp/228.0.0.180:1234
 #EXTINF:-1 tvg-id="cine-plus-ledend" tvg-logo="https://abc.doas.top/picons/cine-plus-ledend.png" group-title="Фильмы/сериалы",Cine+ legend
 http://194.213.121.1:4321/udp/228.0.0.149:1234
