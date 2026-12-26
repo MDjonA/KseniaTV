@@ -8,7 +8,7 @@ https://live.uspeh.my/8130/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="stb-ua" tvg-logo="https://abc.doas.top/picons/stb-ua.png" group-title="Общие",СТБ
 https://live.uspeh.my/8090/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="ictv-ua" tvg-logo="https://abc.doas.top/picons/ictv-ua.png" group-title="Общие",ICTV
-
+http://138.201.201.47//playlist.php?id=1plus1-ukraina-hd
 #EXTINF:-1 tvg-id="ictv-ukraine" tvg-logo="https://abc.doas.top/picons/ictv-ukraine.png" group-title="Общие",ICTV2
 https://live.uspeh.my/8077/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="tet-ua" tvg-logo="https://abc.doas.top/picons/tet-ua.png" group-title="Общие",ТЕТ
