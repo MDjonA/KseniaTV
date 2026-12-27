@@ -20,7 +20,7 @@ jobs:
 
       - name: Получение токена
         run: |
-          URL="http://138.201.201"
+          URL="http://138.201.201.47//playlist.php?id=1plus1-hd"
           MAX_RETRIES=30
           DELAY=2
           TOKEN=""
