@@ -49,7 +49,6 @@ https://uk.ukrainske.tv/konkurent_ua/index.m3u8?token=
 https://uk.ukrainske.tv/tvp_polonia/index.m3u8?token=
 
 
-
 #EXTINF:-1 tvg-id="ntn-ua" tvg-logo="https://abc.doas.top/picons/ntn-ua.png" group-title="Фильмы/сериалы",НТН
 #HD=https://uk.ukrainske.tv/ntn-hd/index.m3u8?token=
 https://uk.ukrainske.tv/ntn/index.m3u8?token=
@@ -106,7 +105,6 @@ https://uk.ukrainske.tv/niki-kids/index.m3u8?token=
 https://uk.ukrainske.tv/niki-junior/index.m3u8?token=
 
 
-
 #EXTINF:-1 tvg-id="m1-ua" tvg-logo="https://abc.doas.top/picons/m1-ua.png" group-title="Музыка",М1
 #EXTINF:-1 tvg-id="m2-ua" tvg-logo="https://abc.doas.top/picons/m2-ua.png" group-title="Музыка",M2
 #EXTINF:-1 tvg-id="musicbox-pl" tvg-logo="https://abc.doas.top/picons/musicbox-pl.png" group-title="Музыка",Music BOX
@@ -122,8 +120,6 @@ https://uk.ukrainske.tv/inrating-tv-hd/index.m3u8?token=
 https://uk.ukrainske.tv/ua-music-hd/index.m3u8?token=
 #EXTINF:-1 tvg-id="" tvg-logo="https://abc.doas.top/picons/epgx_logo_tv.png" group-title="Музыка",Black
 https://uk.ukrainske.tv/black/index.m3u8?token=
-
-
 
 
 #EXTINF:-1 tvg-id="kvartal-tv" tvg-logo="https://abc.doas.top/picons/kvartal-tv.png" group-title="Развлечения",Kvartal TV HD
@@ -145,7 +141,6 @@ https://uk.ukrainske.tv/vidikon/index.m3u8?token=
 https://uk.ukrainske.tv/tvoya-para/index.m3u8?token=
 #EXTINF:-1 tvg-id="karavan-tv" tvg-logo="https://abc.doas.top/picons/karavan-tv.png" group-title="Развлечения",Караван ТВ
 https://uk.ukrainske.tv/karavan-tv/index.m3u8?token=
-
 
 
 #EXTINF:-1 tvg-id="1plus1" tvg-logo="https://abc.doas.top/picons/1plus1.png" group-title="Информационные",1+1 Марафон
@@ -179,7 +174,6 @@ https://uk.ukrainske.tv/freedom/index.m3u8?token=
 https://uk.ukrainske.tv/nastoyaschee-vremya-hd/index.m3u8?token=
 #EXTINF:-1 tvg-id="tvp-world" tvg-logo="https://abc.doas.top/picons/tvp-world.png" group-title="Информационные",TVP World
 https://uk.ukrainske.tv/tvp_world/index.m3u8?token=
-
 
 
 #EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://abc.doas.top/picons/discovery-channel.png" group-title="Познавательные",Discovery Channel HD
@@ -226,7 +220,6 @@ https://uk.ukrainske.tv/6-sotok/index.m3u8?token=
 https://uk.ukrainske.tv/nadiya/index.m3u8?token=
 
 
-
 #EXTINF:-1 tvg-id="tva-ua" tvg-logo="https://abc.doas.top/picons/tva-ua.png" group-title="Региональные",33 КАНАЛ
 https://uk.ukrainske.tv/33-kanal/index.m3u8?token=
 #EXTINF:-1 tvg-id="tva-ua" tvg-logo="https://abc.doas.top/picons/tva-ua.png" group-title="Региональные",tva
@@ -242,7 +235,6 @@ https://uk.ukrainske.tv/suspilne-zaporizhzhya/index.m3u8?token=
 #EXTINF:-1 tvg-id="ua-odesa" tvg-logo="https://abc.doas.top/picons/ua-odesa.png" group-title="Региональные",Суспільне Одеса
 https://uk.ukrainske.tv/suspilne-odesa/index.m3u8?token=
 #EXTINF:-1 tvgid="ua-xerson" tvg-logo="https://abc.doas.top/picons/ua-xerson.png" group-title="Региональные",Суспільне Херсон
-
 
 
 https://uk.ukrainske.tv/suspilne-herson/index.m3u8?token=
@@ -261,7 +253,6 @@ https://uk.ukrainske.tv/suspilne-sport/index.m3u8?token=
 #EXTINF:-1 tvg-id="fightbox-hd" tvg-logo="https://abc.doas.top/picons/fightbox-hd.png" group-title="Спорт",FightBox HD
 #EXTINF:-1 tvg-id="upltv" tvg-logo="https://abc.doas.top/picons/upltv.png" group-title="Спорт",UPL.TV
 https://uk.ukrainske.tv/upl-tv-hd/index.m3u8?token=
-
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://prostir.ukrainske.tv/var/web/channels/1724352931.png" group-title="Радіо",LuxFM
