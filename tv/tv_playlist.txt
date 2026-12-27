@@ -45,6 +45,8 @@ https://uk.ukrainske.tv/k2/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="otse" tvg-logo="https://abc.doas.top/picons/otse.png" group-title="Общие",ОЦЕ HD
 
+#EXTINF:-1 tvg-id="dom" tvg-logo="https://abc.doas.top/picons/dom.png" group-title="Общие",Дім
+https://uk.ukrainske.tv/dim/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="superplus" tvg-logo="https://abc.doas.top/picons/superplus.png" group-title="Общие",Super+
 https://uk.ukrainske.tv/super_plus/index.m3u8?token=
@@ -54,7 +56,7 @@ https://uk.ukrainske.tv/super_plus/index.m3u8?token=
 https://uk.ukrainske.tv/bigudi/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="ua-pershy" tvg-logo="https://abc.doas.top/picons/ua-pershy.png" group-title="Общие",Перший HD
-https://uk.ukrainske.tv/id=suspilne-tb/index.m3u8?token=
+https://uk.ukrainske.tv/suspilne-tb/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="kultura-ua" tvg-logo="https://abc.doas.top/picons/kultura-ua.png" group-title="Общие",Суспільне Культура
 https://uk.ukrainske.tv/ua-kultura/index.m3u8?token=
@@ -62,7 +64,8 @@ https://uk.ukrainske.tv/ua-kultura/index.m3u8?token=
 #EXTINF:-1 tvg-id="konkurent-ua" tvg-logo="https://abc.doas.top/picons/konkurent-ua.png" group-title="Общие",Конкурент Україна
 https://uk.ukrainske.tv/konkurent_ua/index.m3u8?token=
 
-
+#EXTINF:-1 tvg-id="tvp-polonia" tvg-logo="https://abc.doas.top/picons/tvp-polonia.png" group-title="Общие",TVP Polonia
+https://uk.ukrainske.tv/tvp_polonia/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="ntn-ua" tvg-logo="https://abc.doas.top/picons/ntn-ua.png" group-title="Фильмы/сериалы",НТН
 #HD=https://uk.ukrainske.tv/ntn-hd/index.m3u8?token=
@@ -73,7 +76,6 @@ https://uk.ukrainske.tv/ntn/index.m3u8?token=
 https://uk.ukrainske.tv/enter-film/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="cine-plus" tvg-logo="https://abc.doas.top/picons/cine-plus.png" group-title="Фильмы/сериалы",Cine
-#HD=
 
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-logo="https://abc.doas.top/picons/tv1000-cee.png" group-title="Фильмы/сериалы",Viasat Kino
 https://uk.ukrainske.tv/viasat_kino/index.m3u8?token=
@@ -85,7 +87,7 @@ https://uk.ukrainske.tv/viasat_action/index.m3u8?token=
 https://uk.ukrainske.tv/viasat_comedy/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="tv1000-worldkino" tvg-logo="https://abc.doas.top/picons/tv1000-worldkino.png" group-title="Фильмы/сериалы",Viasat Kino World
-https://uk.ukrainske.tv/viasat_world/index.m3u8?token
+https://uk.ukrainske.tv/viasat_world/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="4ever-theater" tvg-logo="https://abc.doas.top/picons/4ever-theater.png" group-title="Фильмы/сериалы",4ever Theater HD
 https://uk.ukrainske.tv/4ever-theater-hd/index.m3u8?token=
@@ -97,39 +99,30 @@ https://uk.ukrainske.tv/4ever-drama-hd/index.m3u8?token=
 https://uk.ukrainske.tv/4ever-cinema-hd/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="cine-plus-ledend" tvg-logo="https://abc.doas.top/picons/cine-plus-ledend.png" group-title="Фильмы/сериалы",Cine+ legend
-#HD=
 
 #EXTINF:-1 tvg-id="cine-plus-hit-hd" tvg-logo="https://abc.doas.top/picons/cine-plus-hit-hd.png" group-title="Фильмы/сериалы",Cine+ hit
-#HD=
 
 #EXTINF:-1 tvg-id="nashe-lubimoe-kino-ua" tvg-logo="https://abc.doas.top/picons/nashe-lubimoe-kino-ua.png" group-title="Фильмы/сериалы",KINOGRANDE
 https://uk.ukrainske.tv/nashe-ulyublene-kino-ua/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="kinowood" tvg-logo="https://abc.doas.top/picons/kinowood.png" group-title="Фильмы/сериалы",KINOWOOD
-#HD=
 
 #EXTINF:-1 tvg-id="kinosweet" tvg-logo="https://abc.doas.top/picons/kinosweet.png" group-title="Фильмы/сериалы",KINOSWEET
-https://uk.ukrainske.tv/kinosweet/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="kinoliving" tvg-logo="https://abc.doas.top/picons/kinoliving.png" group-title="Фильмы/сериалы",KINO LIVING
-#HD=
 
 #EXTINF:-1 tvg-id="tvoje-kino-xit" tvg-logo="https://abc.doas.top/picons/tvoje-kino-xit.png" group-title="Фильмы/сериалы",Твоє кіно Хіт
-#HD=
 
 #EXTINF:-1 tvg-id="tvoje-kino-action" tvg-logo="https://abc.doas.top/picons/tvoje-kino-action.png" group-title="Фильмы/сериалы",Твоє кіно Action
-#HD=
 
 #EXTINF:-1 tvg-id="tvoje-kino-relax" tvg-logo="https://abc.doas.top/picons/tvoje-kino-relax.png" group-title="Фильмы/сериалы",Твоє кіно Relax
 
 #EXTINF:-1 tvg-id="filmua-drama" tvg-logo="https://abc.doas.top/picons/filmua-drama.png" group-title="Фильмы/сериалы",Film.UA Drama
-#HD=
 
 #EXTINF:-1 tvg-id="sonce-ua" tvg-logo="https://abc.doas.top/picons/sonce-ua.png" group-title="Фильмы/сериалы",Сонце
 https://uk.ukrainske.tv/sonce/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="tvij-serial" tvg-logo="https://abc.doas.top/picons/tvij-serial.png" group-title="Фильмы/сериалы",Твій серіал
-#HD=
 
 #EXTINF:-1 tvg-id="dorama" tvg-logo="https://abc.doas.top/picons/dorama.png" group-title="Фильмы/сериалы",DORAMA
 
@@ -182,8 +175,6 @@ https://uk.ukrainske.tv/eu-music-hd/index.m3u8?token=
 #EXTINF:-1 tvg-id="inrating" tvg-logo="https://abc.doas.top/picons/inrating.png" group-title="Музыка",InRating TV HD
 https://uk.ukrainske.tv/inrating-tv-hd/index.m3u8?token=
 
-
-
 #EXTINF:-1 tvg-id="kvartal-tv" tvg-logo="https://abc.doas.top/picons/kvartal-tv.png" group-title="Развлечения",Kvartal TV HD
 https://uk.ukrainske.tv/kvartal_int/index.m3u8?token=
 
@@ -196,13 +187,24 @@ https://uk.ukrainske.tv/tlc-hd/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="continent-e" tvg-logo="https://abc.doas.top/picons/continent-e.png" group-title="Развлечения",Continent E
 
+#EXTINF:-1 tvg-id="milady-television" tvg-logo="https://abc.doas.top/picons/milady-television.png" group-title="Развлечения",Milady TV
+https://uk.ukrainske.tv/milady-tv/index.m3u8?token=
+
 #EXTINF:-1 tvg-id="pro-vsio" tvg-logo="https://abc.doas.top/picons/pro-vsio.png" group-title="Развлечения",8 КАНАЛ
 #EXTVLCOPT:http-user-agent=UA
 #HD=
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
+
 #EXTINF:-1 tvg-id="ua-sumy" tvg-logo="https://abc.doas.top/picons/ua-sumy.png" group-title="Развлечения",Суспільне Суми
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://epgx.net/img/epgx_logo_tv.png" group-title="Развлечения",Відікон
+https://uk.ukrainske.tv/vidikon/index.m3u8?token=
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://prostir.ukrainske.tv/var/web/channels/1728483897.png" group-title="Развлечения",Твоя Пара
+https://uk.ukrainske.tv/tvoya-para/index.m3u8?token=
+
+#EXTINF:-1 tvg-id="karavan-tv" tvg-logo="https://abc.doas.top/picons/karavan-tv.png" group-title="Развлечения",Караван ТВ
+https://uk.ukrainske.tv/karavan-tv/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="1plus1" tvg-logo="https://abc.doas.top/picons/1plus1.png" group-title="Информационные",1+1 Марафон
 #HD=https://uk.ukrainske.tv/1plus1-hd/index.m3u8?token=
@@ -249,9 +251,7 @@ https://uk.ukrainske.tv/freedom/index.m3u8?token=
 https://uk.ukrainske.tv/nastoyaschee-vremya-hd/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="tvp-world" tvg-logo="https://abc.doas.top/picons/tvp-world.png" group-title="Информационные",TVP World
-https://uk.ukrainske.tv/tvp_world/index.m3u8?token
-
-
+https://uk.ukrainske.tv/tvp_world/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://abc.doas.top/picons/discovery-channel.png" group-title="Познавательные",Discovery Channel HD
 https://uk.ukrainske.tv/discovery-channel-hd/index.m3u8?token=
@@ -468,6 +468,3 @@ https://uk.ukrainske.tv/mariya_fm/index.m3u8?token=
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://prostir.ukrainske.tv/var/web/channels/1724848599.png" group-title="Радіо",Голос Надії
 https://uk.ukrainske.tv/radio_golos_nadii/index.m3u8?token=
-
-
-
