@@ -43,7 +43,7 @@ def parse_xmltv_time(value):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--playlist", default="tv/tv_playlist.m3u8")
+    parser.add_argument("--playlist", default="tv/tv_playlist.txt")
     parser.add_argument("--epg", default="https://epgx.net/epg.xml.gz")
     parser.add_argument("--out", default="tv/tv_epg.json.gz")
     parser.add_argument("--past-hours", type=int, default=2)
