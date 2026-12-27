@@ -35,6 +35,7 @@ jobs:
           URL = "http://138.201.201.47//playlist.php?id=1plus1"
           INPUT_FILE = "tv/tv_playlist.txt"
           OUTPUT_FILE = "tv/tv_playlist.enc"
+          VERSION_FILE = "tv/tv_version.txt"
           MAX_RETRIES = 30
           DELAY = 2
 
@@ -70,7 +71,7 @@ jobs:
           with open(INPUT_FILE, "r", encoding="utf-8") as f:
               content = f.read()
 
-          # 3. Находим m3u8?token= (и возможный старый токен до пробела/конца строки) и подставляем новый
+          # 3. Находим m3u8?token= и подставляем новый токен
           updated_content = re.sub(r"(m3u8\?token=)[^\s&]*", rf"\g<1>{token}", content)
 
           # 4. Шифруем AES-256-GCM: 12 байт IV + зашифрованный текст + 16 байт тег
@@ -78,8 +79,8 @@ jobs:
           if not secret:
               raise ValueError("Не задан секрет PLAYLIST_SECRET!")
 
-          key = hashlib.sha256(secret.encode("utf-8")).digest()  # Ровно 32 байта (AES-256)
-          iv = os.urandom(12)  # Стандартный 12-байтный вектор инициализации для GCM
+          key = hashlib.sha256(secret.encode("utf-8")).digest()
+          iv = os.urandom(12)
           aesgcm = AESGCM(key)
           ciphertext = aesgcm.encrypt(iv, updated_content.encode("utf-8"), None)
 
@@ -89,15 +90,29 @@ jobs:
               f.write(iv + ciphertext)
 
           print(f"Плейлист успешно зашифрован и сохранен в {OUTPUT_FILE}")
+
+          # 6. Увеличиваем версию в tv/tv_version.txt на +1
+          current_version = 0
+          if os.path.exists(VERSION_FILE):
+              with open(VERSION_FILE, "r", encoding="utf-8") as vf:
+                  raw_val = vf.read().strip()
+                  if raw_val.isdigit():
+                      current_version = int(raw_val)
+
+          new_version = current_version + 1
+          with open(VERSION_FILE, "w", encoding="utf-8") as vf:
+              vf.write(str(new_version))
+
+          print(f"Версия в {VERSION_FILE} обновлена: {current_version} -> {new_version}")
           EOF
 
-      - name: Сохранение tv/tv_playlist.enc в репозиторий
+      - name: Сохранение tv/tv_playlist.enc и tv/tv_version.txt в репозиторий
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add tv/tv_playlist.enc
+          git add tv/tv_playlist.enc tv/tv_version.txt
           if ! git diff --staged --quiet; then
-            git commit -m "Обновлен зашифрованный плейлист"
+            git commit -m "Обновлен зашифрованный плейлист и версия"
             git pull --rebase
             git push
           else
