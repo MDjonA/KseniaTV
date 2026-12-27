@@ -1,0 +1,105 @@
+name: Update Encrypted Playlist
+
+on:
+  schedule:
+    - cron: '15 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-playlist:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Скачивание репозитория
+        uses: actions/checkout@v4
+
+      - name: Установка библиотеки шифрования
+        run: pip install cryptography
+
+      - name: Получение токена, сборка и шифрование плейлиста
+        env:
+          SECRET_KEY: ${{ secrets.PLAYLIST_SECRET }}
+        run: |
+          python3 - << 'EOF'
+          import os
+          import re
+          import time
+          import hashlib
+          import urllib.request
+          import urllib.error
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+          URL = "http://138.201.201.47//playlist.php?id=1plus1"
+          INPUT_FILE = "tv/tv_playlist.txt"
+          OUTPUT_FILE = "tv/tv_playlist.enc"
+          MAX_RETRIES = 30
+          DELAY = 2
+
+          # 1. Получаем токен в память (без сохранения в файл)
+          token = None
+          headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+
+          for attempt in range(1, MAX_RETRIES + 1):
+              print(f"Попытка {attempt} из {MAX_RETRIES}...")
+              try:
+                  req = urllib.request.Request(URL, headers=headers)
+                  with urllib.request.urlopen(req, timeout=15) as resp:
+                      final_url = resp.geturl()
+                      if "token=" in final_url:
+                          match = re.search(r"token=([^&]+)", final_url)
+                          if match:
+                              token = match.group(1)
+                              print("Токен успешно получен в память!")
+                              break
+              except Exception as e:
+                  pass
+              
+              print(f"Ошибка 429 или редирект не сработал. Ждем {DELAY} сек...")
+              time.sleep(DELAY)
+
+          if not token:
+              raise RuntimeError(f"Не удалось получить токен за {MAX_RETRIES} попыток.")
+
+          # 2. Читаем tv/tv_playlist.txt
+          if not os.path.exists(INPUT_FILE):
+              raise FileNotFoundError(f"Файл {INPUT_FILE} не найден!")
+
+          with open(INPUT_FILE, "r", encoding="utf-8") as f:
+              content = f.read()
+
+          # 3. Находим m3u8?token= (и возможный старый токен до пробела/конца строки) и подставляем новый
+          updated_content = re.sub(r"(m3u8\?token=)[^\s&]*", rf"\g<1>{token}", content)
+
+          # 4. Шифруем AES-256-GCM: 12 байт IV + зашифрованный текст + 16 байт тег
+          secret = os.environ.get("SECRET_KEY", "")
+          if not secret:
+              raise ValueError("Не задан секрет PLAYLIST_SECRET!")
+
+          key = hashlib.sha256(secret.encode("utf-8")).digest()  # Ровно 32 байта (AES-256)
+          iv = os.urandom(12)  # Стандартный 12-байтный вектор инициализации для GCM
+          aesgcm = AESGCM(key)
+          ciphertext = aesgcm.encrypt(iv, updated_content.encode("utf-8"), None)
+
+          # 5. Сохраняем в tv/tv_playlist.enc
+          os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
+          with open(OUTPUT_FILE, "wb") as f:
+              f.write(iv + ciphertext)
+
+          print(f"Плейлист успешно зашифрован и сохранен в {OUTPUT_FILE}")
+          EOF
+
+      - name: Сохранение tv/tv_playlist.enc в репозиторий
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add tv/tv_playlist.enc
+          if ! git diff --staged --quiet; then
+            git commit -m "Обновлен зашифрованный плейлист"
+            git pull --rebase
+            git push
+          else
+            echo "Изменений нет."
+          fi
