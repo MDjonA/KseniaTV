@@ -1,5 +1,5 @@
 #EXTM3U
-#Общие, Фильмы/сериалы, Детские, Музыка, Развлечения, Информационные, Региональные, Познавательные, Спорт, Радио
+#Общие, Фильмы/сериалы, Детские, Музыка, Развлечения, Информационные, Региональные, Познавательные, Спорт, Радио.
 
 #EXTINF:-1 tvg-id="1plus1-ukraina" tvg-logo="https://abc.doas.top/picons/1plus1-ukraina.png" group-title="Общие",1+1 Україна
 #HD=https://uk.ukrainske.tv/1plus1-ukraina-hd/index.m3u8?token=
